@@ -1,2 +1,0 @@
-# Pescar
-juego de pesca
